@@ -72,7 +72,7 @@
            {
       "name": "kstuff-1.15-dr-test3-stable",
       "filename": "kstuff-1.15-dr-test3-stable.elf",
-      "url": "https://github.com/Cyb3rMeth0d/Payload/releases/tag/Kstuff",
+      "url": "https://github.com/Cyb3rMeth0d/Payload/releases/download/Kstuff/kstuff-1.15-dr-test3-stable.elf",
       "source": "https://github.com/Cyb3rMeth0d/Payload/releases/tag/Kstuff",
       "source_direct": "https://github.com/Cyb3rMeth0d/Payload/releases/download/Kstuff/kstuff-1.15-dr-test3-stable.elf",
       "description": "¡Excelentes noticias para todos! ¡Ya tenemos soporte estable para FPKG hasta la versión de firmware 13.60! Muchísimas gracias a @drakmor.",
