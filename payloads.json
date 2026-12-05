@@ -81,6 +81,19 @@
       "category": "Loaders",
       "checksum": "6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5",
       "icon_key": "6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5"
+    },
+               {
+      "name": "VICEHOOK-v0.4a",
+      "filename": "VICEHOOK_v0.4a.elf",
+      "url": "https://github.com/Cyb3rMeth0d/VICEHOOK-v0.4a/releases/download/ViceHook/VICEHOOK_v0.4a.elf",
+      "source": "https://github.com/Cyb3rMeth0d/VICEHOOK-v0.4a/releases/tag/ViceHook",
+      "source_direct": "https://github.com/Cyb3rMeth0d/VICEHOOK-v0.4a/releases/download/ViceHook/VICEHOOK_v0.4a.elf",
+      "description": "VICEHOOK v0.4a– Mod Menu para GTA 6. Una herramienta moderna y personalizable diseñada para mejorar tu experiencia en Vice City. 🔥🌴",
+      "last_update": "2026-12-05",
+      "version": "0.4a",
+      "category": "Mod-Menu",
+      "checksum": "d03ffab786f82873604870ee712c946c87a52763aed2f21a2cdd6720d633896d",
+      "icon_key": "d03ffab786f82873604870ee712c946c87a52763aed2f21a2cdd6720d633896d"
     }
   ]
 }
