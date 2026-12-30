@@ -107,6 +107,19 @@
       "category": "Loader",
       "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
       "icon_key": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c"
+    },
+                       {
+      "name": "RocketHEN",
+      "filename": "RocketHEN.elf",
+      "url": "https://github.com/Cyb3rMeth0d/RocketHEN/releases/download/PS5/RocketHEN.elf",
+      "source": "https://github.com/Cyb3rMeth0d/RocketHEN/releases/tag/PS5",
+      "source_direct": "https://github.com/Cyb3rMeth0d/RocketHEN/releases/download/PS5/RocketHEN.elf",
+      "description": "🚀 RocketHEN | SPACE EDITION para PS5 (11.00–13.60) por Cyb3rMeth0d. Payload todo-en-uno",
+      "last_update": "2026-12-30",
+      "version": "V2.5",
+      "category": "Loader",
+      "checksum": "3d0e91f2a63ad47c9930f8fa7538b8478897b6767f824057763717d1ebc603c4",
+      "icon_key": "3d0e91f2a63ad47c9930f8fa7538b8478897b6767f824057763717d1ebc603c4"
     }
   ]
 }
